@@ -20,7 +20,7 @@
     "@tanstack/react-router-ssr-query": "^1.167.3",
     "@tanstack/react-start": "^1.170.1",
     "concurrently": "^8.2.2",
-    "convex": "^1.19.0",
+    "convex": "^1.19.1",
     "ky": "^1.7.4",
     "msw": "^2.7.0",
     "react": "^19.0.0",

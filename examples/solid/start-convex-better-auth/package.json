@@ -18,7 +18,7 @@
     "@tanstack/solid-start": "^1.170.1",
     "better-auth": "^1.6.19",
     "clsx": "^2.1.1",
-    "convex": "^1.28.2",
+    "convex": "^1.19.1",
     "convex-solidjs": "^0.0.3",
     "redaxios": "^0.5.1",
     "solid-js": "^1.9.10",
