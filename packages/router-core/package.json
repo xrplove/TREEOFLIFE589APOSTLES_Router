@@ -184,7 +184,7 @@
   "dependencies": {
     "@tanstack/history": "workspace:*",
     "cookie-es": "^3.0.0",
-    "seroval": "^1.8.3",
+    "seroval": "^1.8.4",
     "seroval-plugins": "^1.8.0"
   },
   "devDependencies": {
