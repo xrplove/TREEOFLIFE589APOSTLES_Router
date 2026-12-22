@@ -16,7 +16,7 @@
     "@tanstack/solid-router": "^1.170.44",
     "@tanstack/solid-router-devtools": "^1.167.5",
     "@tanstack/solid-start": "^1.170.1",
-    "better-auth": "^1.6.19",
+    "better-auth": "^1.7.16",
     "clsx": "^2.1.1",
     "convex": "^1.28.2",
     "convex-solidjs": "^0.0.3",
